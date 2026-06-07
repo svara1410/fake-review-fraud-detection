@@ -1,0 +1,5 @@
+venv/
+fake_reviews_dataset.csv
+__pycache__/
+*.pyc
+*.pkl
